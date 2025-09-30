@@ -9,7 +9,7 @@ import random
 #4. 클래스를 제작
 #5
 
-class soccerball:
+class Soccerball:
     def __init__(self):
         pass
 
@@ -87,6 +87,10 @@ def reset_world():
 
     zombie = Zombie()
     world.append(zombie)
+
+    soccerball = Soccerball()
+    world.append(soccerball)
+
 
 
 
