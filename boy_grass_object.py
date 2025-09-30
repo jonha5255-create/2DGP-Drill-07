@@ -8,6 +8,15 @@ import random
 #3. 행위를 도출
 #4. 클래스를 제작
 #5
+class MaxSoccerBall:
+    def __init__(self):
+        self.x = random.randint(82,719)
+        self.y = 599
+        self.image = load_image('ball41x41.png')
+    def update(self):
+        self.y -= random.randint(5, 10)
+    def draw(self):
+        pass
 
 class MiniSoccerBall:
     def __init__(self):
@@ -100,7 +109,8 @@ def reset_world():
     minisoccerball = [MiniSoccerBall() for _ in range(10)]
     world += minisoccerball
 
-
+    maxsoccerball = [MaxSoccerBall() for _ in range(10)]
+    world += maxsoccerball
 
 
 
