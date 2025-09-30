@@ -17,6 +17,8 @@ class Soccerball:
         self.image = load_image('ball41x41.png')
     def update(self):
         self.y -= random.randint(1, 6)
+        if self.y < 72:
+            self.y = 72
         pass
     def draw(self):
         self.image.clip_draw(0,0,42,42,self.x,self.y)
