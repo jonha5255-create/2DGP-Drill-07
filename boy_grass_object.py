@@ -18,6 +18,7 @@ class MaxSoccerBall:
         if self.y < 81:
             self.y = 81
     def draw(self):
+        self.image.clip_draw(0,0,81,81,self.x,self.y)
         pass
 
 class MiniSoccerBall:
