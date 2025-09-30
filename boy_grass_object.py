@@ -9,6 +9,10 @@ import random
 #4. 클래스를 제작
 #5
 
+class soccerball:
+    def __init__(self):
+        pass
+
 class Zombie:
     def __init__(self):
         self.x, self.y = 100, 170
