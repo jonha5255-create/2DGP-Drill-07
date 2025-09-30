@@ -15,6 +15,8 @@ class MaxSoccerBall:
         self.image = load_image('ball41x41.png')
     def update(self):
         self.y -= random.randint(5, 10)
+        if self.y < 81:
+            self.y = 81
     def draw(self):
         pass
 
