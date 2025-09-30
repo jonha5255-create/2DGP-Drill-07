@@ -99,8 +99,8 @@ def reset_world():
     zombie = Zombie()
     world.append(zombie)
 
-    soccerball = Soccerball()
-    world.append(soccerball)
+    soccerball = [Soccerball() for _ in range(20)]
+    world += soccerball
 
 
 
