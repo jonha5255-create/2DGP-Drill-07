@@ -11,6 +11,11 @@ import random
 
 class Soccerball:
     def __init__(self):
+        self.x = random.randint(50,750)
+        self.y = 599
+    def update(self):
+        pass
+    def draw(self):
         pass
 
 class Zombie:
