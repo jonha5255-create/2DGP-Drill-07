@@ -9,17 +9,15 @@ import random
 #4. 클래스를 제작
 #5
 
-class Soccerball:
+class MiniSoccerBall:
     def __init__(self):
         self.x = random.randint(50,750)
         self.y = 599
         self.image = load_image('ball21x21.png')
-        self.image = load_image('ball41x41.png')
     def update(self):
-        self.y -= random.randint(1, 6)
+        self.y -= random.randint(1, 10)
         if self.y < 72:
             self.y = 72
-        pass
     def draw(self):
         self.image.clip_draw(0,0,42,42,self.x,self.y)
         pass
@@ -99,8 +97,8 @@ def reset_world():
     zombie = Zombie()
     world.append(zombie)
 
-    soccerball = [Soccerball() for _ in range(20)]
-    world += soccerball
+    minisoccerball = [MiniSoccerBall() for _ in range(10)]
+    world += minisoccerball
 
 
 
