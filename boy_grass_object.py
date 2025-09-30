@@ -10,13 +10,13 @@ import random
 #5
 class MaxSoccerBall:
     def __init__(self):
-        self.x = random.randint(82,719)
+        self.x = random.randint(0,740)
         self.y = 599
         self.image = load_image('ball41x41.png')
     def update(self):
-        self.y -= random.randint(5, 10)
-        if self.y < 81:
-            self.y = 81
+        self.y -= random.randint(1, 8)
+        if self.y < 85:
+            self.y = 85
     def draw(self):
         self.image.clip_draw(0,0,81,81,self.x,self.y)
         pass
@@ -27,7 +27,7 @@ class MiniSoccerBall:
         self.y = 599
         self.image = load_image('ball21x21.png')
     def update(self):
-        self.y -= random.randint(1, 10)
+        self.y -= random.randint(1, 5)
         if self.y < 72:
             self.y = 72
     def draw(self):
@@ -109,12 +109,11 @@ def reset_world():
     zombie = Zombie()
     world.append(zombie)
 
-    minisoccerball = [MiniSoccerBall() for _ in range(10)]
-    world += minisoccerball
-
     maxsoccerball = [MaxSoccerBall() for _ in range(10)]
     world += maxsoccerball
 
+    minisoccerball = [MiniSoccerBall() for _ in range(10)]
+    world += minisoccerball
 
 
 reset_world()
